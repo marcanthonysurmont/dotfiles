@@ -12,3 +12,8 @@ source $ZSH/oh-my-zsh.sh
 
 # Aliases for Oh My Zsh
 alias pa="php artisan"
+
+# Set the NVM configuration directory
+export NVM_DIR="$HOME/.nvm"
+[ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
+
