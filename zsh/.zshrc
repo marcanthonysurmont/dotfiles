@@ -17,3 +17,5 @@ alias pa="php artisan"
 export NVM_DIR="$HOME/.nvm"
 [ -s "$NVM_DIR/nvm.sh" ] && \. "$NVM_DIR/nvm.sh"
 
+# Set the Composer configuration directory
+export PATH="$HOME/.config/composer/vendor/bin:$PATH"
