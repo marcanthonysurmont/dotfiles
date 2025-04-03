@@ -57,6 +57,15 @@ else
     echo "Oh My Zsh is already installed."
 fi
 
+# Change the default shell to Zsh
+if [[ "$SHELL" != "$(which zsh)" ]]; then
+    echo "Changing default shell to Zsh..."
+    chsh -s $(which zsh)
+    echo "Please log out and log back in to apply changes."
+else
+    echo "Zsh is already the default shell."
+fi
+
 # Set up symlinks for dotfiles using stow
 echo "Setting up dotfiles with stow..."
 
