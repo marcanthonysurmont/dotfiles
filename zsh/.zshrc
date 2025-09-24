@@ -19,7 +19,7 @@ alias pa="php artisan"
 alias odoocker-start='sudo docker compose up -d --build && sudo docker-compose logs odoo'
 alias odoocker-stop='sudo docker compose down'
 alias odoocker-restart='odoocker-stop && odoocker-start'
-alias odoocker-logs='docker compose logs -f --tail odoo'
+alias odoocker-logs='sudo docker compose logs -f --tail odoo'
 alias odoocker-restart-logs='odoocker-restart && odoocker-logs'
 alias odoocker-remove-all='docker compose down -v'
 
