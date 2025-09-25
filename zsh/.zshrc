@@ -16,7 +16,7 @@ source $ZSH/oh-my-zsh.sh
 
 # Aliases for Oh My Zsh
 alias pa="php artisan"
-alias odoocker-start='sudo docker compose up -d --build && sudo docker-compose logs odoo'
+alias odoocker-start='sudo docker compose up -d --build && sudo docker compose logs odoo'
 alias odoocker-stop='sudo docker compose down'
 alias odoocker-restart='odoocker-stop && odoocker-start'
 alias odoocker-logs='sudo docker compose logs -f --tail odoo'
