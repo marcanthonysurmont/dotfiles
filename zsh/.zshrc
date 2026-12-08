@@ -49,5 +49,3 @@ if [ -d "/opt/webstorm/bin" ]; then
   alias webstorm="sh /opt/webstorm/bin/webstorm.sh"
 fi
 
-# Created by `pipx` on 2025-10-13 09:21:37
-export PATH="$PATH:/home/cc-3/.local/bin"
